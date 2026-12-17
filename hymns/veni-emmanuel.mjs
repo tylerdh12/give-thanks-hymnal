@@ -228,18 +228,19 @@ export function midi(name) {
 
 export function abcPitch(name, clef) {
   const match = /^([A-G])(#)?(-?\d+)$/.exec(name);
+  if (!match) throw new Error("Bad pitch " + name);
   const letter = match[1];
   const sharp = match[2] === "#";
   const oct = Number(match[3]);
-  // ABC: C = C4, c = C5, C, = C3, c' = C6. Bass writes the sounding pitch the same way.
+  // ABC middle C is C4, written C. Uppercase A–B are A4–B4, so A3 is A, and A2 is A,,.
+  // Lowercase is the next octave (c = C5); each apostrophe goes up one more.
+  // The clef does not change the written octave: ABC pitches are sounding pitches.
+  void clef;
   let token;
-  if (oct <= 2) token = letter + ",".repeat(3 - oct);
-  else if (oct === 3) token = letter + ",";
-  else if (oct === 4) token = letter;
-  else if (oct === 5) token = letter.toLowerCase();
-  else token = letter.toLowerCase() + "'".repeat(oct - 5);
-  if (sharp && !token.startsWith("F") && !token.startsWith("f")) token = "^" + token;
-  // F# is in the key signature.
+  if (oct >= 5) token = letter.toLowerCase() + "'".repeat(oct - 5);
+  else token = letter + ",".repeat(4 - oct);
+  // F# is in the E minor key signature, so it is not marked with ^.
+  if (sharp && letter !== "F") token = "^" + token;
   return token;
 }
 
