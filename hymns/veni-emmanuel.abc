@@ -1,0 +1,49 @@
+X:1
+T: 
+M: 4/4
+L: 1/8
+K: Emin
+%%score (S A) | (T B)
+%%stretchlast 1
+%%staffwidth 980
+%%scale 1
+%%partsbox 0
+%%vocalspace 92
+%%sysstaffsep 36
+%%staffsep 24
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+[V:S] B2 | (B4 A2) G2 | (A4 B4) | B2 A2 G2 (G A) | B2 A6 |
+w: O come, O come, Em- man- u- el, and ran- som cap- tive
+w: O come, thou Rod of Jes- se, free thine own from Sa- tan's
+w: O come, thou Day- spring, come and cheer our spir- its by thine
+w: O come, thou Key of Da- vid, come, and o- pen wide our
+[V:A] G2 | (E4 D2) E2 | (C4 D4) | G2 E2 E2 (E F) | G2 E6 |
+[V:T] B,2 | (G,4 F,2) B,2 | (E,4 G,4) | D2 C2 B,2 (B, C) | D2 C6 |
+[V:B] E,2 | (E,4 D,2) E,2 | (A,,4 G,,4) | G,,2 A,,2 E,2 (E, A,,) | G,,2 A,,6 |
+[V:S] G2 (E E) G2 A2 | G2 A2 B2 c2 | B2 E6 |
+w: Is- ra- el, that mourns in low- ly ex- ile here,
+w: tyr- an- ny; from depths of hell thy peo- ple save,
+w: ad- vent here; dis- perse the gloom- y clouds of night,
+w: heav'n- ly home; make safe the way that leads on high,
+[V:A] E2 (B, B,) D2 E2 | E2 F2 G2 G2 | G2 B,6 |
+[V:T] B,2 (G, G,) B,2 C2 | B,2 D2 D2 E2 | D2 G,6 |
+[V:B] E,2 (E, E,) G,,2 A,,2 | E,2 D,2 G,,2 C,2 | G,,2 E,6 |
+[V:S] B2 (B4 A2) | G2 A2 B2 G2 | E6 B2 | (B4 A2) G2 |
+w: un- til the Son of God ap- pear. Re- joice! Re- joice!
+w: and give them vic- t'ry o'er the grave. * * * *
+w: and death's dark shad- ows put to flight. * * * *
+w: and close the path to mis- er- y. * * * *
+[V:A] G2 (E4 D2) | E2 C2 D2 E2 | B,6 G2 | (E4 D2) E2 |
+[V:T] B,2 (G,4 F,2) | B,2 E,2 G,2 B,2 | G,6 B,2 | (G,4 F,2) B,2 |
+[V:B] E,2 (E,4 D,2) | E,2 A,,2 G,,2 E,2 | E,6 E,2 | (E,4 D,2) E,2 |
+[V:S] (A4 B4) | B2 A2 (E F) G2 | A2 B2 B2 A2 | (G E) F2 G2 F2 | E8 |
+w: Em- man- u- el shall * come to thee, O Is- ra- el. * * * *
+w: * * * * * * * * * * * * * * * * *
+w: * * * * * * * * * * * * * * * * *
+w: * * * * * * * * * * * * * * * * *
+[V:A] (C4 D4) | G2 E2 (C D) E2 | E2 D2 G2 F2 | (E B,) D2 E2 D2 | B,8 |
+[V:T] (E,4 G,4) | D2 C2 (A, A,) B,2 | C2 G,2 D2 D2 | (B, G,) A,2 B,2 A,2 | G,8 |
+[V:B] (A,,4 G,,4) | G,,2 A,,2 (A,, D,) E,2 | A,,2 G,,2 G,,2 D,2 | (E, E,) D,2 E,2 D,2 | E,8 |
